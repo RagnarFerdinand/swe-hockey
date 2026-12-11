@@ -217,14 +217,6 @@
    "borta": "Hässelby Kälvesta HC",
    "resultat": ""
   },
-  "85701030|Hedesunda IF/Brynäs IF 2|Åker/Strängnäs HC": {
-   "datum": "2026-12-13",
-   "tid": "15:30",
-   "arena": "Hedesunda Ishall",
-   "hemma": "Hedesunda IF/Brynäs IF 2",
-   "borta": "Åker/Strängnäs HC",
-   "resultat": ""
-  },
   "85701028|Almtuna IS|IK Göta": {
    "datum": "2026-12-13",
    "tid": "14:15",
@@ -476,6 +468,14 @@
   "85701060|Hedesunda IF/Brynäs IF 2|Åker/Strängnäs HC": {
    "datum": "2027-05-15",
    "tid": "",
+   "arena": "Hedesunda Ishall",
+   "hemma": "Hedesunda IF/Brynäs IF 2",
+   "borta": "Åker/Strängnäs HC",
+   "resultat": ""
+  },
+  "85701030|Hedesunda IF/Brynäs IF 2|Åker/Strängnäs HC": {
+   "datum": "2027-05-15",
+   "tid": "00:01",
    "arena": "Hedesunda Ishall",
    "hemma": "Hedesunda IF/Brynäs IF 2",
    "borta": "Åker/Strängnäs HC",
